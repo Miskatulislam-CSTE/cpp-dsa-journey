@@ -13,11 +13,13 @@ A structured collection of my **C++ programming** implementations, **Object-Orie
 ---
 
 ## Repository Structure
-   -----text------
+  ```text
 cpp-dsa-journey/
-├── 01-CPP-Basics/                  # Core syntax, pointers, references, recursion
-├── 02-OOP-in-CPP/                  # Classes, objects, inheritance, polymorphism
-├── 03-STL-Containers/              # Vector, pair, map, set, stack, queue, priority queue
-├── 04-Data-Structures-Algorithms/  # Searching, sorting, DP, graphs, greedy, backtracking
-├── 05-Online-Judge-Solutions/      # Solutions from LeetCode, Codeforces, HackerRank, VJudge
+├── 01-CPP-Basics/                # Core syntax, pointers, references, recursion
+├── 02-OOP-in-CPP/                # Classes, objects, inheritance, polymorphism
+├── 03-STL-Containers/            # Vector, pair, map, set, stack, queue, priority queue
+├── 04-Data-Structures-Algorithms/# Searching, sorting, DP, graphs, greedy, backtracking
+├── 05-Online-Judge-Solutions/    # Solutions from LeetCode, Codeforces, HackerRank, VJudge
 └── README.md
+```
+
